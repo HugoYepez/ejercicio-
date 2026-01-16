@@ -1,0 +1,6 @@
+Registro#1
+Nombre: juan
+Edad: 10
+Registro#2
+Nombre: maria
+Edad: 20
